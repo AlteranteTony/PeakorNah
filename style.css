@@ -2,6 +2,7 @@
     display: grid;
     grid-template-columns: repeat(3,1fr);
     gap:30px;
+
 }
 .albums img{
     display: block;
@@ -21,6 +22,7 @@
     border-radius: 3px;
     padding: 5px;
     text-align: center;
+    font-size: 30px;
 }
 .albums h2{
     font-size: 20px;
@@ -38,7 +40,7 @@
 
 }
 
-#topic{
+.topic{
     text-align: center;
     color: rgb(238, 67, 67);
     background-color: rgb(233, 233, 73);
@@ -81,4 +83,25 @@ body{
 
 .my-music{
     box-shadow: 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.topic a{
+    display: block;
+    text-decoration:none;
+    padding:4px;
+    font-weight: bold;
+    color: rgb(224, 56, 56);
+    font-size: 16px;
+
+}
+
+.topic a:hover{
+    color: rgb(225, 148, 255);
+    transform: translateY(-4px) scale(1.1);
+}
+
+
+.peaky{
+    text-align: center;
+    font-size: 30px;
 }
