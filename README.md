@@ -13,6 +13,8 @@ so it's a website that only uses html and css to display your fav albums,songs ,
   - Html
   - css
 
+# how to modify
+- download it and customize it according to yourself
 
 
   
