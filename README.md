@@ -7,7 +7,7 @@ so it's a website that only uses html and css to display your fav albums,songs ,
 - have fun
 
   # Images
-
+![imagealt](https://github.com/AlteranteTony/PeakorNah/blob/42bc60d50fbf686d47b7e7f7865d0ad9a73a14eb/websiteSS/ss2.png)
 
   # Tech stack
   - Html
