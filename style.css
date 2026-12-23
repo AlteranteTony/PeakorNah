@@ -1,6 +1,6 @@
 #album-box{
     display: grid;
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(2,1fr);
     gap:30px;
 
 }
@@ -48,7 +48,7 @@
     box-shadow: 10px 10px rgba(0, 0, 0, 0.5);
 }
 
-albums h2:hover{
+.albums h2:hover{
     transition: 0.3s ease ;
 }
 .albums h2:hover{
