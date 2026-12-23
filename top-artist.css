@@ -1,0 +1,78 @@
+.leaderboard{
+    width: 600px;
+    margin: 30px auto;
+    padding: 5px;
+}
+
+.rankings{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+
+}
+
+.rankings img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 1px 1px rgba(0, 0, 0, 0.5);
+}
+.rankings :hover{
+    transform: translateY(-5px) scale(1.1);
+}
+
+.no{
+    color: rgb(123, 255, 255);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.name{
+    font-weight: bold;
+    flex: 1;
+
+}
+
+.streams{
+    color: azure;
+    font-size: 16px;
+}
+
+body{
+   background-color:  rgb(59, 177, 255);
+    
+}
+
+.topic{
+    background-color: rgb(234, 245, 76);
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.topic a{
+    display: block;
+    text-decoration:none;
+    padding:4px;
+    font-weight: bold;
+    color: rgb(224, 56, 56);
+    font-size: 16px;
+
+}
+
+.topic a:hover{
+    color: rgb(225, 148, 255);
+    transform: translateY(-4px) scale(1.1);
+}
+
+.bottom-thing{
+    text-align: center;
+    background-color: rgb(234, 245, 76);
+      font-weight: bold;
+    box-shadow: 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.bottom-thing :hover{
+    transform: translateY(-5px) scale(1.1);
+}
